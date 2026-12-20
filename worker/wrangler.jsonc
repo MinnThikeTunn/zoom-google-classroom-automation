@@ -10,13 +10,13 @@
     {
       "binding": "DB",
       "database_name": "zoom-classroom-db",
-      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "database_id": "28be89ce-e0a3-49ca-a773-43d7cc5ca9c8",
       "migrations_dir": "migrations"
     }
   ],
   "vars": {
-    "GITHUB_OWNER": "REPLACE_WITH_GITHUB_OWNER",
-    "GITHUB_REPO": "REPLACE_WITH_GITHUB_REPO",
+    "GITHUB_OWNER": "MinnThikeTunn",
+    "GITHUB_REPO": "zoom-google-classroom-automation",
     "MAX_ATTEMPTS": "3",
     "STALE_MINUTES": "60"
   }
