@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zoom-classroom-runner"
+version = "1.0.0"
+description = "Archives Zoom cloud recordings to Google Drive and publishes them to Google Classroom."
+requires-python = ">=3.11"
+dependencies = [
+    "google-api-python-client>=2.140.0",
+    "google-auth>=2.30.0",
+    "google-auth-oauthlib>=1.2.0",
+    "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

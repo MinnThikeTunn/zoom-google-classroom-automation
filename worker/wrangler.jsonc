@@ -1,0 +1,23 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "zoom-classroom-worker",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-01-01",
+  "triggers": {
+    "crons": ["*/30 * * * *"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "zoom-classroom-db",
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "GITHUB_OWNER": "REPLACE_WITH_GITHUB_OWNER",
+    "GITHUB_REPO": "REPLACE_WITH_GITHUB_REPO",
+    "MAX_ATTEMPTS": "3",
+    "STALE_MINUTES": "60"
+  }
+}

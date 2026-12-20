@@ -1,0 +1,12 @@
+{
+  "courses": [
+    {
+      "zoom_meeting_id": "12345678901",
+      "classroom_course_id": "987654321098",
+      "course_title": "Example Course (Template)",
+      "drive_folder_name": "Example Course",
+      "topic_name": "Recordings",
+      "is_active": false
+    }
+  ]
+}

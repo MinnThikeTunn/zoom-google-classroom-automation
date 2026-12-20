@@ -1,0 +1,33 @@
+# Node / Wrangler
+node_modules/
+worker/.wrangler/
+worker/dist/
+.dev.vars
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local credentials
+.env
+.env.*
+!runner/.env.example
+client_secret*.json
+token.json
+
+# Temporary media downloads
+*.mp4
+*.m4a
+tmp/
+downloads/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
