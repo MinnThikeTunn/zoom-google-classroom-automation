@@ -7,6 +7,14 @@
       "drive_folder_name": "test",
       "topic_name": "Recordings",
       "is_active": true
+    },
+    {
+      "zoom_meeting_id": "85079780962",
+      "classroom_course_id": "904011623631",
+      "course_title": "test",
+      "drive_folder_name": "test",
+      "topic_name": "Recordings",
+      "is_active": true
     }
   ]
 }
